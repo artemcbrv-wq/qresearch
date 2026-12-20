@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>03_Financial_Model/Financial_Model_Assumptions.md</title><style>
+:root{font-family:Arial,Helvetica,sans-serif;color:#1f2937;background:#f8fafc}body{margin:0;padding:24px;line-height:1.5}main{max-width:1200px;margin:auto;background:white;padding:28px;border-radius:12px;box-shadow:0 2px 12px #0001}h1,h2,h3{color:#0f172a}h1{border-bottom:3px solid #2563eb;padding-bottom:12px}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}th,td{border:1px solid #cbd5e1;padding:7px;vertical-align:top}th{background:#e2e8f0;text-align:left}tr:nth-child(even){background:#f8fafc}a{color:#1d4ed8}code{background:#f1f5f9;padding:2px 4px;border-radius:4px}.meta{background:#eff6ff;border-left:4px solid #2563eb;padding:12px;margin:16px 0}.doc{border-top:2px solid #e2e8f0;margin-top:32px;padding-top:12px}.nav{columns:2;column-gap:30px}.nav a{display:block;margin:4px 0}.small{font-size:13px;color:#475569}@media(max-width:700px){body{padding:8px}main{padding:14px}.nav{columns:1}table{font-size:12px}}
+</style></head><body><main><h1>03_Financial_Model/Financial_Model_Assumptions.md</h1><div class="meta">HTML conversion of MD document. Status: research draft; not submission-ready.</div><h1 id="sec-1">Financial Model Assumptions</h1>
+<h2 id="sec-2">База</h2>
+<ul>
+<li>Дата оценки: 20 декабря 2026 (UTC). Последняя подтверждённая вторичная котировка: ₽2,400 на 18 декабря 2026 (T-Bank, вторичный источник; MOEX был недоступен).</li>
+<li>LTM Q3 2026 рассчитан как FY2025 + 9M2026 − 9M2025.</li>
+<li>Все суммы в млн ₽, если не указано иное.</li>
+</ul>
+<h2 id="sec-3">Капитал и акции</h2>
+<ul>
+<li>Общее число акций по IR: 47,184,918.</li>
+<li>Акции в обращении по IR: 41,906,046 (данные на 25.11.2026).</li>
+<li>В данных IR есть арифметическое расхождение на 25 акций; также есть различия с балансовой статьёй «собственные акции». Для базовой оценки используется официальное <code>outstanding_count</code> = 41.906046 млн; чувствительность по общему числу акций показана отдельно.</li>
+<li>Чистый долг на 30.09.2026: ₽1,642.271 млн (компания определила как долг минус денежные средства и краткосрочные инвестиции).</li>
+<li>Неконтролирующие доли (NCI) на балансовую дату: ₽11,296.844 млн. В базовой DCF вычитаются как прокси рыночной стоимости NCI; это не подтверждённая рыночная оценка.</li>
+<li>Официальный Q&amp;A по АДР подтверждает конвертацию 1:1, но не раскрывает текущее количество неконвертированных бумаг. Вторичная оценка «Велес Капитал» на конец 1П2025: 14.29% или около 7.2 млн акций.</li>
+<li>Дополнительная чувствительность: NCI 7.2 млн акций и incentive shares 2.641608 млн включаются в знаменатель (51.747654 млн), без двойного вычета NCI. Base target в этом методе — ₽2,052.</li>
+</ul>
+<h2 id="sec-4">DCF</h2>
+<ul>
+<li>Горизонт: 5 лет (2027–2031), terminal value по Gordon growth.</li>
+<li>FCFF = EBIT × (1 − tax) + D&amp;A − CAPEX − ΔNWC. ΔNWC в базовом сценарии = 0 из-за высокой неопределённости тайминга contract liabilities.</li>
+<li>D&amp;A = 4% выручки; CAPEX и налоги — сценарные допущения.</li>
+<li>WACC: Bear 19%, Base 17%, Bull 15%. Обоснование: ключевая ставка ЦБ 14% на 18.12.2026, высокая страновая/регуляторная неопределённость, ликвидность и корпоративные риски; не используются американские параметры.</li>
+<li>Terminal growth: Bear 1%, Base 2%, Bull 3%.</li>
+</ul>
+<h2 id="sec-5">Ограничения</h2>
+<ul>
+<li>Excel-модель <code>Financial_Model.xlsx</code> создана вручную через OOXML и проверена на целостность ZIP/XML: листы Assumptions, Historical, Forecast, Valuation, Sensitivity. Структурированная копия также сохранена в <code>Financial_Model.csv</code>.</li>
+<li>Полная аудированная консолидированная IFRS-отчётность FY2025 не скачана; есть Annual Report 2025, RAS audit и неаудированные press releases.</li>
+<li>NCI book value используется как прокси; это ключевой источник неопределённости оценки.</li>
+<li>Текущая цена — вторичный источник, не MOEX.</li>
+</ul></main></body></html>

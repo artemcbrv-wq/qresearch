@@ -1,0 +1,9 @@
+Task,Agent role,Model,Tool,Result,Verification,Human involvement
+Web research and source discovery,CIO / all roles,mistral-5-0-nano,connector_web_search.web_search/open_url,"Found official IR, CFA rules, CBR and market sources",URLs opened or downloaded; primary sources prioritized,User requested research; no human verification yet
+PDF extraction,Financial / CFA audit,mistral-5-0-nano,ocr_document,"Extracted Q3 2026, FY2025, Investor Day and CFA rules",Cross-checked key figures against tables; OCR errors logged,No human verification yet
+Financial model and DCF,Financial / Valuation,mistral-5-0-nano,run_typescript + Python,Built Bear/Base/Bull DCF and reverse DCF,Arithmetic recomputed; assumptions documented,No human verification yet
+File generation,CIO,mistral-5-0-nano,bash/write_file,Created research registers and draft documents,Fact-check log identifies unverified items,No human verification yet
+ADR and governance PDF extraction,CIO / Forensic / CFA audit,mistral-5-0-nano,ocr_document,"Extracted Annual Report, RAS audit, Dividend Policy and ADR Q&A",Key share/NCI/dividend facts cross-checked; OCR limitations logged,No human verification yet
+Excel model generation,Financial / Valuation,mistral-5-0-nano,Python zipfile + OOXML,"Created Financial_Model.xlsx with five sheets and formulas",ZIP/XML validated; Excel opening and formula review still required,No human verification yet
+HTML package generation,CIO,mistral-5-0-nano,Python custom Markdown/CSV converter,"Created 61 standalone HTML files and combined index.html",HTML structure and file presence checked; visual review still required,No human verification yet
+Word report generation,CIO,mistral-5-0-nano,Python zipfile + OOXML,"Created Final_Research_Report_EN.docx and Final_Research_Report_RU.docx",DOCX ZIP/XML validated; Word opening and formatting review still required,No human verification yet

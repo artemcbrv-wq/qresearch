@@ -1,0 +1,34 @@
+Fact,Value,Unit,Period,Source,URL,Status,Note
+FY2025 revenue,"41,203.402",RUB million,FY2025,HEAD databook / release,https://investor.hh.ru/directus-assets/31a4a2aa-0386-4dc9-98fc-e00a7f025f62,VERIFIED,"Press release rounds to 41,203"
+FY2025 adjusted EBITDA,"22,761.895",RUB million,FY2025,HEAD databook,https://investor.hh.ru/directus-assets/31a4a2aa-0386-4dc9-98fc-e00a7f025f62,VERIFIED,Margin 55.2%
+FY2025 net income,"17,989.497",RUB million,FY2025,HEAD release,https://investor.hh.ru/directus-assets/e8aa4c6a-e489-4728-966d-b0765018026a,VERIFIED,"Owners 15,245.646; NCI 2,743.851"
+Q3 2026 revenue,"10,965.901",RUB million,Q3 2026,HEAD release p7,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,+0.2% y/y
+Q3 2026 adjusted EBITDA,"5,984.453",RUB million,Q3 2026,HEAD release p10,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,Margin 54.6%
+Q3 2026 net income,"4,795.533",RUB million,Q3 2026,HEAD release p7,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,-16.5% y/y
+Q3 2026 paying clients,"259,164",clients,Q3 2026,HEAD release p3,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,-11.3% y/y
+Q3 2026 SMB clients,"209,375",clients,Q3 2026,HEAD release p3,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,-13.2% y/y
+Q3 2026 large client ARPC,"298,333",RUB,Q3 2026,HEAD release p3,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,+4.8% y/y
+9M2026 CFO,"10,909.444",RUB million,9M 2026,HEAD release p9,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,-22.5% y/y
+9M2026 CAPEX,"2,218.892",RUB million,9M 2026,HEAD release p9,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,"Intangibles 351.262 + PP&E 1,867.630"
+Net debt 30.09.2026,"1,642.271",RUB million,30.09.2026,HEAD release p12,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,Company-defined net debt
+NCI book value 30.09.2026,"11,296.844",RUB million,30.09.2026,HEAD release p8,https://investor.hh.ru/directus-assets/9c77b3d8-1c28-4bfa-bf4d-7f5defdfd45f,VERIFIED,Key valuation uncertainty
+Shares total,"47,184,918",shares,25.11.2026,HEAD IR,https://investor.hh.ru/ru/shareholders-and-investors,VERIFIED,Official IR field
+Shares outstanding,"41,906,046",shares,25.11.2026,HEAD IR,https://investor.hh.ru/ru/shareholders-and-investors,PARTIALLY VERIFIED,Arithmetic discrepancy of 25 shares vs total minus incentive/buyback
+Current price,"2,400",RUB/share,18.12.2026,T-Bank,https://www.tbank.ru/invest/stocks/HEAD/,SECONDARY SOURCE ONLY,MOEX unavailable; other quotes differ
+Key rate,14.00,% p.a.,18.12.2026,Bank of Russia,https://www.cbr.ru/eng/press/keypr/,VERIFIED,Official decision
+Unemployment,2.2,%,2026,Rosstat via secondary,https://roschart.ru/en/blog/uroven-bezraboticy-v-2026-godu,SECONDARY SOURCE ONLY,Primary Rosstat table not downloaded
+CFA report language,English,rule,2026-2027,CFA Official Rules 2.6(c),https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/research-challenge-official-rules.pdf,VERIFIED,Written report must be English
+CFA report length,10 + 10,A4 pages,2026-2027,CFA Official Rules Appendix A,https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/research-challenge-official-rules.pdf,VERIFIED,10 pages plus appendix up to 10
+CFA AI use,Allowed with disclosure,rule,2026-2027,"CFA Official Rules 2.4(d), Appendix B",https://www.cfainstitute.org/sites/default/files/-/media/documents/support/research-challenge/challenge/research-challenge-official-rules.pdf,VERIFIED,Must not present AI content as wholly original human work
+Databook adjusted EBITDA sheet FY2025 net income,"23,881.807",RUB million,FY2025,HEAD databook,https://investor.hh.ru/directus-assets/31a4a2aa-0386-4dc9-98fc-e00a7f025f62,CONTRADICTED,"Sheet duplicates FY2024 net income in one row; use PL sheet/release 17,989.497"
+Investor Day p24 OCR text,Nonsensical repeated years,text,2026,OCR of Investor Day,https://investor.hh.ru/directus-assets/2ae814cd-9909-4e0e-951b-247377f76c34,CONTRADICTED,OCR error; do not use p24 data
+RBC current price snippet,"2,954",RUB/share,undated,RBC,https://www.rbc.ru/quote/ticker/293446,CONTRADICTED,Conflicts with dated T-Bank quote; not used
+Annual Report total shares,"47,184,918",shares,31.12.2025,HEAD Annual Report 2025 p6,https://investor.hh.ru/directus-assets/62683647-1edc-417d-b357-19486b14ed2c,VERIFIED,ISIN RU000A107662; HEAD trading since 26.09.2024
+Annual Report voting shares,"44,493,980",shares,31.12.2025,HEAD Annual Report 2025 p6,https://investor.hh.ru/directus-assets/62683647-1edc-417d-b357-19486b14ed2c,VERIFIED,Total less incentive shares
+Incentive shares,"2,690,938",shares,31.12.2025,HEAD Annual Report 2025 p7,https://investor.hh.ru/directus-assets/62683647-1edc-417d-b357-19486b14ed2c,VERIFIED,No voting or dividends; treasury shares zero
+Auditor,"AO KAPT",text,FY2025,HEAD Annual Report / RAS audit,https://investor.hh.ru/directus-assets/ca77b34e-58cc-404a-8706-22cc02b52647,VERIFIED,RAS audit; consolidated IFRS ZIP still missing
+Related-party transactions 2025,None reported,text,FY2025,HEAD related-party report,https://investor.hh.ru/directus-assets/8537a14a-624c-4240-8633-e69084cd8462,VERIFIED via OCR,Appendix to annual report
+Dividend policy,"60-100% of adjusted net income",rule,current,HEAD Dividend Policy,https://investor.hh.ru/directus-assets/a4112176-d9df-4592-9836-64a8ee26129b,VERIFIED via OCR,At least annually; may skip if net debt/adj. EBITDA >2.5x
+ADR conversion ratio,1 ADR = 1 share,rule,2025,HEAD ADR Conversion Q&A p3,https://investor.hh.ru/directus-assets/1aa827ca-7211-4e88-9659-62a84cad58eb,VERIFIED via OCR,Unconverted ADRs have no voting or dividend rights
+NCI estimated shares,"about 7.2",million shares,30.06.2025,Veles Capital via Finam,https://www.finam.ru/publications/item/finalnye-dividendy-khedkhantera-mogut-byt-na-urovne-220-rubley-na-aktsiyu-20260225-1635/,SECONDARY SOURCE ONLY,NCI 14.29%; current quantity not disclosed
+ESG paper recycling,5445,kg,FY2025,HEAD Annual Report 2025 p32,https://investor.hh.ru/directus-assets/62683647-1edc-417d-b357-19486b14ed2c,VERIFIED via OCR,Not financially material to DCF
