@@ -1,0 +1,4 @@
+scenario,PV_explicit_FCFF_RUB_m,PV_terminal_RUB_m,enterprise_value_RUB_m,less_net_debt_RUB_m,less_NCI_book_RUB_m,equity_after_NCI_RUB_m,shares_outstanding_m,target_price_RUB,upside_downside_vs_2400_%,target_no_NCI_RUB,target_if_total_shares_RUB,target_NCI_7_2m_shares_RUB,target_full_dilution_NCI_plus_incentive_RUB,upside_full_dilution_vs_2400_%
+Bear,37815.7,26385.3,64201.0,1642.271,11296.844,51261.9,41.906046,1223.3,-49.0,1492.8,1086.4,1274.0,1208.9,-49.6
+Base,54128.2,53689.1,107817.3,1642.271,11296.844,94878.2,41.906046,2264.1,-5.7,2533.6,2010.8,2162.2,2051.8,-14.5
+Bull,71286.5,101178.6,172465.1,1642.271,11296.844,159526.0,41.906046,3806.8,58.6,4076.3,3380.9,3478.7,3301.1,37.5
